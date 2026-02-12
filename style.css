@@ -1,0 +1,50 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+   
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 30%;
+    background-color: ligthgray;
+    padding: 20px;
+    border-right: 3px solid rgb(61, 40, 40);
+}
+.content {
+    width: 70%;
+    padding: 20px;
+}
+.sidebar h2, .content h2 {
+  font-size: 18px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 20px;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+
+p, li {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%
+}
